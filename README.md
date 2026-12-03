@@ -38,7 +38,8 @@ I'm a third-year B.Tech student specializing in Artificial Intelligence and Data
 - VS Code
 - Jupyter Notebook
 - MySQL
-
+- Adv.Exel
+- PowerBI
 *Web Technologies*
 - HTML
 - CSS
